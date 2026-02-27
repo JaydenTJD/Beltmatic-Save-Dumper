@@ -67,7 +67,7 @@ void all(std::string game, std::string path) {
 int main() {
     std::string game;
     CubbyMenu::Menu gameselect;
-    gameselect.add_header("Enter the number corrosponding to the game:");
+    gameselect.add_header("Enter the number corresponding to the game:");
     gameselect.add_item("Both", [&game](){game = "Both";});
     gameselect.add_item("Beltmatic", [&game](){game = "\\Beltmatic\\Saves\\";});
     gameselect.add_item("Beltex", [&game](){game = "\\Beltex\\Saves\\";});
@@ -78,7 +78,7 @@ int main() {
     if (game == "Both") {
         std::cout << "Saves will be listed in alphabetical order separated by the game. Beltmatic first then Beltex." << std::endl;
     }
-    menu.add_header("Enter the number corrosponding to the save:");
+    menu.add_header("Enter the number corresponding to the save:");
     menu.add_item("All", [game, &path](){all(game, path);});
 
     if (game == "Both") {
