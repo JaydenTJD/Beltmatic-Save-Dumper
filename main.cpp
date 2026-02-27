@@ -46,7 +46,7 @@ void extract(std::string path, std::string name) {
     std::filesystem::create_directory(name);
     miniz_cpp::zip_file archive(XOR);
     archive.extractall(name);
-    std::cout << "Succesfully extracted to " + name + ".zip" << std::endl;
+    std::cout << "Succesfully extracted to " + name + "/savegame.xml" << std::endl;
 }
 
 void all(std::string game, std::string path) {
